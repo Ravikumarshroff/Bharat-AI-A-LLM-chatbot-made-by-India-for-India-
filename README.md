@@ -57,13 +57,6 @@ GitHub
 
 User → Web Interface → API → OpenRouter LLM → AI Response → Displayed in Chat
 
-## 🌐 Live Demo
-
-Add your deployed website link here.
-
-Example:
-
-https://bharat-ai-v1-jispos1na-kushagra486s-projects.vercel.app/
 
 ---
 
