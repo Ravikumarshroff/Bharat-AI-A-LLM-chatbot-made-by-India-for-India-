@@ -136,7 +136,7 @@ AI productivity tools
 
 ## 👨‍💻 Author
 
-Kushagra Gupta
+Ravi Shroff
 
 ---
 
